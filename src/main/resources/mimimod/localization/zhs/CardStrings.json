@@ -1,0 +1,347 @@
+{
+  "${modID}:C_Adult": {
+    "DESCRIPTION": "只有当你手中所有牌的费用均为0时才能打出。 NL 造成 !D! 点伤害。",
+    "EXTENDED_DESCRIPTION": [
+      "我手中有费用不为0的牌。"
+    ],
+    "NAME": "大人"
+  },
+  "${modID}:C_Asta": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 获得 !B! 点 格挡 。 NL 施加 !M! 层 虚弱 。",
+    "NAME": "艾斯塔的慈悲"
+  },
+  "${modID}:C_CallUp": {
+    "DESCRIPTION": "恢复 !${modID}:heal! 点生命。 NL 抽 !M! 张牌。",
+    "NAME": "召集令"
+  },
+  "${modID}:C_Friendship": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 造成 !D! 点伤害两次。",
+    "NAME": "朋友"
+  },
+  "${modID}:C_Funeral": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 消耗 至多 !M! 张牌。",
+    "UPGRADE_DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 消耗 至多 !M! 张牌。",
+    "NAME": "葬礼"
+  },
+  "${modID}:C_Happiness": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 造成 !D! 点伤害。 NL 施加 !M! 层 虚弱 。",
+    "NAME": "幸福"
+  },
+  "${modID}:C_Hug": {
+    "DESCRIPTION": "获得 !B! 点 格挡 。 NL 恢复 !M! 点生命。",
+    "NAME": "拥抱"
+  },
+  "${modID}:C_Lecture": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 造成 !D! 点伤害。 NL 抽 !M! 张牌。",
+    "UPGRADE_DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 造成 !D! 点伤害。 NL 抽 !M! 张牌。",
+    "NAME": "课程"
+  },
+  "${modID}:C_MagicBolt": {
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 施加 !M! 层 ${modID}:魔法烧伤 。",
+    "NAME": "尖刺魔法"
+  },
+  "${modID}:C_MagicSpark": {
+    "DESCRIPTION": "对你和敌人施加 !M! 层 ${modID}:魔法烧伤 。",
+    "NAME": "火花魔法"
+  },
+  "${modID}:C_Manga": {
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 若你本场战斗上一次打出的牌费用为0，恢复 !M! 点生命。",
+    "NAME": "漫画书"
+  },
+  "${modID}:C_Onigiri": {
+    "DESCRIPTION": "恢复 !M! 点生命。",
+    "NAME": "饭团"
+  },
+  "${modID}:C_Picnic": {
+    "DESCRIPTION": "恢复 !M! 点生命 X 次。 NL 获得 !B! 点 格挡 X 次。",
+    "NAME": "野餐"
+  },
+  "${modID}:C_RabbitPlushie": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 提高 !M! 点最大生命。 NL 消耗 。",
+    "NAME": "兔玩偶"
+  },
+  "${modID}:C_Responsibility": {
+    "DESCRIPTION": "获得等同于你本回合已失去生命值的 格挡 。",
+    "EXTENDED_DESCRIPTION": [
+      " NL （获得 !B! 点 格挡 。）"
+    ],
+    "NAME": "责任",
+    "UPGRADE_DESCRIPTION": "获得等同于你本回合已失去生命值+6的 格挡 。"
+  },
+  "${modID}:C_Sack": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 获得 !B! 点 格挡 。",
+    "NAME": "麻袋"
+  },
+  "${modID}:C_Spin": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 造成 !D! 点伤害。",
+    "NAME": "转圈圈"
+  },
+  "${modID}:C_WandSlash": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 对所有敌人造成 !D! 点伤害。",
+    "NAME": "顺劈斩"
+  },
+  "${modID}:C_Willful": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 对随机敌人造成 !D! 点伤害 !M! 次。",
+    "NAME": "任性"
+  },
+  "${modID}:R_Accompany": {
+    "DESCRIPTION": "每当攻击造成未 格挡 伤害，施加 !M! 层 ${modID}:魔法烧伤 。",
+    "NAME": "搭档"
+  },
+  "${modID}:R_Accomplice": {
+    "DESCRIPTION": "你的攻击造成三倍伤害。 NL 下回合死亡。 NL 消耗 。",
+    "NAME": "共犯",
+    "UPGRADE_DESCRIPTION": "保留。 NL 你的攻击造成三倍伤害。 NL 下回合死亡。 NL 消耗 。"
+  },
+  "${modID}:R_Confession": {
+    "DESCRIPTION": "只能在满生命值时被打出。 NL 失去 !${modID}:hurt! 点生命。 NL 对所有敌人造成 !D! 点伤害。",
+    "EXTENDED_DESCRIPTION": [
+      "我必须满生命值。"
+    ],
+    "NAME": "告白"
+  },
+  "${modID}:R_Evolve": {
+    "DESCRIPTION": " 虚无 。 NL 使你的最大生命值提高!M!%。 NL 消耗 。",
+    "NAME": "日日进化",
+    "UPGRADE_DESCRIPTION": "使你的最大生命值提高!M!%。 NL 消耗 。"
+  },
+  "${modID}:R_FlowerRing": {
+    "DESCRIPTION": "过量治疗被转化为 格挡 。 NL 格挡 在你回合开始时不被移除。",
+    "NAME": "花环"
+  },
+  "${modID}:R_GoodStudent": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 抽 !M! 张卡。 NL 丢弃手牌中所有耗能不为0的牌。",
+    "NAME": "优等生"
+  },
+  "${modID}:R_Hope": {
+    "DESCRIPTION": "你手牌中每有一张耗能为0的牌，获得 !M! 点 格挡 。",
+    "EXTENDED_DESCRIPTION": [
+      " NL (获得 !B! 点 格挡 。)"
+    ],
+    "NAME": "希望"
+  },
+  "${modID}:R_Kimishinu": {
+    "DESCRIPTION": "你距离满生命值每有1点，造成的攻击伤害提高 !M! %。",
+    "NAME": "与你相恋到生命尽头"
+  },
+  "${modID}:R_Legacy": {
+    "DESCRIPTION": "对你和所有敌人施加 !M! 层 ${modID}:魔法烧伤 。 NL 消耗 。",
+    "NAME": "遗产"
+  },
+  "${modID}:R_Marry": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 对所有敌人造成 !D! 点伤害。",
+    "NAME": "誓言"
+  },
+  "${modID}:R_NoMagic": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 获得 !M! 层无实体。 NL 消耗 。",
+    "NAME": "并非魔法"
+  },
+  "${modID}:R_PrayTime": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 获得 [E] [E] 。 NL 抽 !M! 张卡。 NL 消耗 。",
+    "NAME": "祈祷时间"
+  },
+  "${modID}:R_Return": {
+    "DESCRIPTION": "抽到时，恢复 !M! 点生命， NL 然后丢弃自身。",
+    "NAME": "回家",
+    "EXTENDED_DESCRIPTION": [
+      "我不能打出这张牌。"
+    ]
+  },
+  "${modID}:R_Textbook": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 从抽牌堆中选择 !M! 张卡牌加入手牌。 NL 消耗 。",
+    "NAME": "课本",
+    "UPGRADE_DESCRIPTION": "  固有 。 NL 失去 !${modID}:hurt! 点生命。 NL 从抽牌堆中选择 !M! 张卡牌加入手牌。 NL 消耗 。"
+  },
+  "${modID}:R_TheGirlthatDiesNot": {
+    "DESCRIPTION": "使你的生命值变为1。 NL 造成等同于你最大生命值x0.8的伤害。",
+    "EXTENDED_DESCRIPTION": [
+      " NL (造成 !D!点伤害。)"
+    ],
+    "NAME": "不死的女孩",
+    "UPGRADE_DESCRIPTION": "使你的生命值变为1。 NL 造成等同于你最大生命值的伤害。"
+  },
+  "${modID}:R_Undying": {
+    "DESCRIPTION": "每当你从一张牌中失去生命时， 对所有敌人造成 !M! 点伤害。",
+    "NAME": "至死不渝"
+  },
+  "${modID}:S_Dash": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 造成 !D! 点伤害。",
+    "NAME": "冲刺"
+  },
+  "${modID}:S_Defend": {
+    "DESCRIPTION": "获得 !B! 点 格挡 。",
+    "NAME": "防御"
+  },
+  "${modID}:S_RecoveryMagic": {
+    "DESCRIPTION": "恢复 !M! 点生命。",
+    "NAME": "修复魔法"
+  },
+  "${modID}:S_Strike": {
+    "DESCRIPTION": "造成 !D! 点伤害。",
+    "NAME": "打击"
+  },
+  "${modID}:U_Ari": {
+    "DESCRIPTION": "造成等同于你身上 ${modID}:魔法烧伤 层数+!M!点伤害。",
+    "EXTENDED_DESCRIPTION": [
+      " NL (造成 !D!点伤害。)"
+    ],
+    "NAME": "亚里的思绪"
+  },
+  "${modID}:U_Bath": {
+    "DESCRIPTION": "你每从卡牌中失去40点生命，获得 !M! 点最大生命值。",
+    "UPGRADE_DESCRIPTION": "  固有 。 NL 你每从卡牌中失去40点生命，获得 !M! 点最大生命值。",
+    "NAME": "沐浴"
+  },
+  "${modID}:U_BodySlam": {
+    "DESCRIPTION": "造成等同于你 !M!% 最大生命值的伤害。",
+    "EXTENDED_DESCRIPTION": [
+      " NL (造成 !D!点伤害。)"
+    ],
+    "NAME": "全身撞击"
+  },
+  "${modID}:U_Chant": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 消耗 1张卡牌。 NL 造成等同于其花费x!M!点伤害。",
+    "NAME": "念咒"
+  },
+  "${modID}:U_Departure": {
+    "DESCRIPTION": "  固有 。 NL 造成 !D! 点伤害。 NL 失去 !${modID}:hurt! 点生命。 NL 消耗 。",
+    "NAME": "出发"
+  },
+  "${modID}:U_Dodge": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 造成 !D! 点伤害。 NL 如果你不足50%生命值，获得 [E] 并抽1张牌。",
+    "NAME": "闪躲"
+  },
+  "${modID}:U_Duel": {
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 若斩杀，则获得!M!点最大生命。 NL 消耗 。",
+    "NAME": "对决"
+  },
+  "${modID}:U_EmergencyDrug": {
+    "DESCRIPTION": "保留。 NL 恢复 !M! 点生命。 NL 消耗 。",
+    "NAME": "应急药品"
+  },
+  "${modID}:U_ExamPaper": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 获得 [E] [E] 。",
+    "NAME": "试卷",
+    "UPGRADE_DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 获得 [E] [E] [E] 。"
+  },
+  "${modID}:U_FlowerField": {
+    "DESCRIPTION": "使你和所有敌人的 ${modID}:魔法烧伤 层数翻倍。 NL 消耗 。",
+    "NAME": "花田",
+    "UPGRADE_DESCRIPTION": "使你和所有敌人的 ${modID}:魔法烧伤 层数变为三倍。 NL 消耗 。"
+  },
+  "${modID}:U_GrowingUp": {
+    "DESCRIPTION": "本回合内，每当你恢复生命值，获得等量 格挡 。",
+    "NAME": "成长"
+  },
+  "${modID}:U_Haru": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 造成 !D! 点伤害。 NL 施加 !M! 层 易伤 。",
+    "NAME": "小春的勇气"
+  },
+  "${modID}:U_Hatsukoi": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 使你手牌中随机一张牌在本场战斗中耗能变为0。 NL 抽1张牌。 NL 消耗 。",
+    "NAME": "初恋"
+  },
+  "${modID}:U_HealingMagic": {
+    "DESCRIPTION": "恢复一半已损失生命值。 NL 消耗 。",
+    "NAME": "治愈魔法",
+    "UPGRADE_DESCRIPTION": "恢复一半已损失生命值。"
+  },
+  "${modID}:U_Housecleaning": {
+    "DESCRIPTION": " 消耗 1张牌。 NL 抽 !M! 张卡。",
+    "NAME": "大扫除"
+  },
+  "${modID}:U_Indulge": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 造成 !D! 点伤害。",
+    "NAME": "溺爱"
+  },
+  "${modID}:U_Infirmary": {
+    "DESCRIPTION": "在你的回合结束时， 恢复 !M! 点生命。",
+    "NAME": "医务室"
+  },
+  "${modID}:U_Jealousy": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 对所有敌人造成 !D! 点伤害。",
+    "NAME": "嫉妒"
+  },
+  "${modID}:U_LibrarySearch": {
+    "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 抽 !M! 张卡。",
+    "NAME": "图书馆"
+  },
+  "${modID}:U_Loneliness": {
+    "DESCRIPTION": "造成等同于你本回合失去的生命值的伤害。",
+    "EXTENDED_DESCRIPTION": [
+      " NL (造成 !D!点伤害。)"
+    ],
+    "NAME": "孤独"
+  },
+  "${modID}:U_Lovers": {
+    "DESCRIPTION": "阻止下一次你受到的生命值损伤。 NL 消耗 。",
+    "NAME": "恋人",
+    "UPGRADE_DESCRIPTION": "保留。 NL 阻止下一次你受到的生命值损伤。 NL 消耗 。"
+  },
+  "${modID}:U_Lunch": {
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 恢复 !M! 点生命。",
+    "NAME": "午餐"
+  },
+  "${modID}:U_MagicMist": {
+    "DESCRIPTION": "对你和所有敌人施加 !M! 层 ${modID}:魔法烧伤 。",
+    "NAME": "灰尘魔法"
+  },
+  "${modID}:U_MakingCookies": {
+    "DESCRIPTION": "你距离满生命值每有20%，获得 [E] 。",
+    "EXTENDED_DESCRIPTION": [
+      " NL (获得",
+      " 。)"
+    ],
+    "NAME": "做饼干",
+    "UPGRADE_DESCRIPTION": "你距离满生命值每有15%，获得 [E] 。"
+  },
+  "${modID}:U_NeverLetGo": {
+    "DESCRIPTION": "每当你从一张卡牌中失去大于等于5点生命， 抽1张牌。",
+    "NAME": "不再放手"
+  },
+  "${modID}:U_Nurse": {
+    "DESCRIPTION": "在你的回合开始时，对你和所有敌人施加 !M! 层 ${modID}:魔法烧伤 。",
+    "NAME": "护士的潇洒"
+  },
+  "${modID}:U_Present": {
+    "DESCRIPTION": "每回合内你第三次从卡牌失去生命值时， NL 获得 [E] 。",
+    "UPGRADE_DESCRIPTION": "  固有 。 NL 每回合内你第三次从卡牌失去生命值时，NL 获得 [E] 。",
+    "NAME": "礼物"
+  },
+  "${modID}:U_Promise": {
+    "DESCRIPTION": "你每在本回合中失去生命一次，这张牌的耗能就减少 [E] 。 NL 造成 !D! 点伤害。",
+    "NAME": "承诺"
+  },
+  "${modID}:U_ReanimationMagic": {
+    "DESCRIPTION": "恢复 !M! 点生命。",
+    "NAME": "苏生魔法"
+  },
+  "${modID}:U_Relax": {
+    "DESCRIPTION": "不能被打出。 NL 当在手牌中时，你每打出另一张牌， 恢复 !M! 点生命。 NL 在你的回合结束时， 失去 !${modID}:hurt! 点生命。",
+    "EXTENDED_DESCRIPTION": [
+      "我不能打出这张牌。"
+    ],
+    "NAME": "休息"
+  },
+  "${modID}:U_Roommate": {
+    "DESCRIPTION": "每当你从一张牌中失去生命时，恢复 !M! 点生命。",
+    "NAME": "双人间"
+  },
+  "${modID}:U_Sacrifice": {
+    "DESCRIPTION": "本回合内，每当你从一张牌中失去生命时， 对全体敌人施加!M!层 易伤 。",
+    "NAME": "牺牲"
+  },
+  "${modID}:U_Seiran": {
+    "DESCRIPTION": "每当你从一张牌中失去生命时，获得 !M! 点 格挡 。",
+    "NAME": "青兰的觉悟"
+  },
+  "${modID}:U_Snack": {
+    "DESCRIPTION": "获得 !M! 点最大生命值。 NL 消耗 。",
+    "NAME": "零食"
+  },
+  "${modID}:U_Teacher": {
+    "DESCRIPTION": " 虚无 。 NL 在你的回合开始时，失去10点生命， 消耗 至多!M! 张牌。",
+    "UPGRADE_DESCRIPTION": "在你的回合开始时，失去10点生命， 消耗 至多!M! 张牌。",
+    "NAME": "教师的智慧"
+  }
+}

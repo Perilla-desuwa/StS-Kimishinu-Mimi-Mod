@@ -1,0 +1,30 @@
+{
+  "${modID}:Cookie": {
+    "NAME": "Cookie",
+    "FLAVOR": "Recipes are simple but ensured to be yummy.",
+    "DESCRIPTIONS": [
+      "Whenever you play a card that costs 0, heal #b1 HP."
+    ]
+  },
+  "${modID}:StrawberryJam": {
+    "NAME": "Strawberry Jam",
+    "FLAVOR": "Sweet and foamy.",
+    "DESCRIPTIONS": [
+      "At the end of your turn, consume ALL [E] , deal #b2 damage to ALL enemies for each [E] consumed."
+    ]
+  },
+  "${modID}:Salt": {
+    "NAME": "Salt",
+    "FLAVOR": "Used in onigiri.",
+    "DESCRIPTIONS": [
+  "While your HP is at or below #b50%, you have #b3 additional #yDexterity."
+]
+  },
+  "${modID}:BottledFlower": {
+    "NAME": "Bottled Flower",
+    "FLAVOR": "Seems to be daisy.",
+    "DESCRIPTIONS": [
+      "At the end of combat, heal #b6 HP."
+    ]
+  }
+}

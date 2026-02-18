@@ -1,0 +1,114 @@
+{
+  "${modID}:BlockOverflowPower": {
+    "DESCRIPTIONS": [
+      "过量的治疗会转化为格挡。"
+    ],
+    "NAME": "治疗溢出"
+  },
+  "${modID}:CuredPower": {
+    "DESCRIPTIONS": [
+      "每当你因卡牌失去40点生命，便提高 #b",
+      " 点最大生命。"
+    ],
+    "NAME": "治愈"
+  },
+  "${modID}:DeterminationPower": {
+    "DESCRIPTIONS": [
+      "每当你因卡牌失去生命，获得 #b",
+      " 点格挡。"
+    ],
+    "NAME": "决心"
+  },
+  "${modID}:EnlightenPower": {
+    "DESCRIPTIONS": [
+      "在你的回合开始时，失去10点生命，并消耗至多 #b",
+      " 张牌。"
+    ],
+    "NAME": "启迪"
+  },
+  "${modID}:GrowUpPower": {
+    "DESCRIPTIONS": [
+      "当你恢复生命时，获得等量的 #y格挡。"
+    ],
+    "NAME": "成长"
+  },
+  "${modID}:InfirmaryPower": {
+    "DESCRIPTIONS": [
+      "在你的回合结束时，恢复 #b",
+      " 点 #y生命。"
+    ],
+    "NAME": "保健室"
+  },
+  "${modID}:KimishinuPower": {
+    "DESCRIPTIONS": [
+      "你每损失1点生命（相对于满生命），造成的伤害提高 #b",
+      "%。（当前提高 #b",
+      "% 伤害。）"
+    ],
+    "NAME": "与你相恋到生命尽头"
+  },
+  "${modID}:MagicFumePower": {
+    "DESCRIPTIONS": [
+      "在你的回合开始时，对你和所有敌人施加 #b",
+      " 层 #y魔法 #y烧伤。"
+    ],
+    "NAME": "烟雾魔法"
+  },
+  "${modID}:MagicScorchPower": {
+    "DESCRIPTIONS": [
+      "在你的回合开始时，失去 #b",
+      " 点生命。若你因卡牌失去生命，则移除。",
+      "在其回合开始时，失去 #b",
+      " 点生命。"
+    ],
+    "NAME": "魔法烧伤"
+  },
+  "${modID}:MagicSynergyPower": {
+    "DESCRIPTIONS": [
+      "每当你造成未被格挡的攻击伤害时，施加 #b",
+      " 层 #y魔法 #y烧伤。"
+    ],
+    "NAME": "协同攻击"
+  },
+  "${modID}:NeverLetGoPower": {
+    "DESCRIPTIONS": [
+      "每当你因卡牌失去超过5点生命时，抽 #b1 张牌。",
+      "每当你因卡牌失去超过5点生命时，抽 #b",
+      " 张牌。"
+    ],
+    "NAME": "不再放手"
+  },
+  "${modID}:PresentPower": {
+    "DESCRIPTIONS": [
+      "每回合第三次因卡牌失去生命时，获得 "
+    ],
+    "NAME": "礼物"
+  },
+  "${modID}:SacrificePower": {
+    "DESCRIPTIONS": [
+      "每当你因卡牌失去生命时，对所有敌人施加 #b",
+      " 层 #y易伤。"
+    ],
+    "NAME": "牺牲"
+  },
+  "${modID}:TripleDamagePower": {
+    "DESCRIPTIONS": [
+      "#y攻击 造成三倍伤害。"
+    ],
+    "NAME": "三倍伤害"
+  },
+  "${modID}:UndyingPower": {
+    "DESCRIPTIONS": [
+      "每当你因卡牌失去生命时，对所有敌人造成 #b",
+      " 点伤害。"
+    ],
+    "NAME": "至死不渝"
+  },
+  "${modID}:WarmthPower": {
+    "DESCRIPTIONS": [
+      "每当你因卡牌失去生命时，恢复 #b",
+      " 点 #y生命。"
+    ],
+    "NAME": "温暖"
+  }
+}

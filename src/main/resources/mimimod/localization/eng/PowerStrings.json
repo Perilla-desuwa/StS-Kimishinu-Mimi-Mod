@@ -1,0 +1,114 @@
+{
+  "${modID}:BlockOverflowPower": {
+    "DESCRIPTIONS": [
+      "Excessive healing is converted to block."
+    ],
+    "NAME": "Healing Overflow"
+  },
+  "${modID}:CuredPower": {
+    "DESCRIPTIONS": [
+      "For every 40 HP you lose from cards, raise your Max HP by #b",
+      " ."
+    ],
+    "NAME": "Cured"
+  },
+  "${modID}:DeterminationPower": {
+    "DESCRIPTIONS": [
+      "Whenever you lose HP from a card, gain #b",
+      " block."
+    ],
+    "NAME": "Determination"
+  },
+  "${modID}:EnlightenPower": {
+    "DESCRIPTIONS": [
+      "At the start of your turn, lose 10 HP and exhaust up to #b",
+      " cards."
+    ],
+    "NAME": "Enlighten"
+  },
+  "${modID}:GrowUpPower": {
+    "DESCRIPTIONS": [
+      "When you heal, gain equal amount of #yBlock."
+    ],
+    "NAME": "Grown Up"
+  },
+  "${modID}:InfirmaryPower": {
+    "DESCRIPTIONS": [
+      "At the end of your turn, heal #b",
+      " #yHP."
+    ],
+    "NAME": "Infirmary"
+  },
+  "${modID}:KimishinuPower": {
+    "DESCRIPTIONS": [
+      "You deal #b",
+      "% more damage for every 1 HP you are to full. (Deals #b",
+      "% more damage.)"
+    ],
+    "NAME": "Kimi ga shinu made koi wo shitai"
+  },
+  "${modID}:MagicFumePower": {
+    "DESCRIPTIONS": [
+      "At the start of your turn, apply #b",
+      " #yMagic #yScorch to you and ALL enemies."
+    ],
+    "NAME": "Magic Fume"
+  },
+  "${modID}:MagicScorchPower": {
+    "DESCRIPTIONS": [
+      "At the start of your turn, lose #b",
+      " HP. Removed when you lose HP from a card.",
+      "At the start of its turn, loses #b",
+      " HP."
+    ],
+    "NAME": "Magic Scorch"
+  },
+  "${modID}:MagicSynergyPower": {
+    "DESCRIPTIONS": [
+      "Whenever you deal unblocked attack damage, apply #b",
+      " #yMagic #yScorch."
+    ],
+    "NAME": "Magic Synergy Attack"
+  },
+  "${modID}:NeverLetGoPower": {
+    "DESCRIPTIONS": [
+      "Whenever you lose more than 5 HP from a card, draw #b1 card.",
+      "Whenever you lose more than 5 HP from a card, draw #b",
+      " cards."
+    ],
+    "NAME": "Never Let Go"
+  },
+  "${modID}:PresentPower": {
+    "DESCRIPTIONS": [
+      "The third time you lose HP from a card each turn, gain "
+    ],
+    "NAME": "Present"
+  },
+  "${modID}:SacrificePower": {
+    "DESCRIPTIONS": [
+      "Whenever you lose HP from a card, apply #b",
+      " #yVulnerable to ALL enemies."
+    ],
+    "NAME": "Sacrifice"
+  },
+  "${modID}:TripleDamagePower": {
+    "DESCRIPTIONS": [
+      "#yAttacks deal triple damage."
+    ],
+    "NAME": "Triple Damage"
+  },
+  "${modID}:UndyingPower": {
+    "DESCRIPTIONS": [
+      "Whenever you lose HP from a card, deal #b",
+      " damage to ALL enemies."
+    ],
+    "NAME": "Till Death"
+  },
+  "${modID}:WarmthPower": {
+    "DESCRIPTIONS": [
+      "Whenever you lose HP from a card, heal #b",
+      " #yHP."
+    ],
+    "NAME": "Warmth"
+  }
+}

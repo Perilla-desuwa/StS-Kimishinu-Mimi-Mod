@@ -1,0 +1,23 @@
+{
+  "${modID}:ScorchPotion": {
+    "NAME": "瓶装魔力",
+    "DESCRIPTIONS": [
+      "施加",
+      "层魔法烧伤。"
+    ]
+  },
+  "${modID}:HealPotion": {
+    "NAME": "瓶装治疗",
+    "DESCRIPTIONS": [
+      "恢复",
+      "点生命。"
+    ]
+  },
+  "${modID}:LifePotion": {
+  "NAME": "瓶装生命",
+  "DESCRIPTIONS": [
+    "获得",
+    "点最大生命值"
+  ]
+}
+}

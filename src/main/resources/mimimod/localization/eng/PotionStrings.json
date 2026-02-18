@@ -1,0 +1,23 @@
+{
+  "${modID}:ScorchPotion": {
+    "NAME": "Magic in Vile",
+    "DESCRIPTIONS": [
+      "Apply ",
+      " #yMagic #yScorch."
+    ]
+  },
+  "${modID}:HealPotion": {
+    "NAME": "Heal in Vile",
+    "DESCRIPTIONS": [
+      "Heal ",
+      " HP."
+    ]
+  },
+  "${modID}:LifePotion": {
+  "NAME": "Life in Vile",
+  "DESCRIPTIONS": [
+    "Gain ",
+    " Max HP."
+  ]
+}
+}
