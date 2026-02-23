@@ -65,8 +65,7 @@
     "EXTENDED_DESCRIPTION": [
       " NL (Gain !B! block.)"
     ],
-    "NAME": "Responsibility",
-    "UPGRADE_DESCRIPTION": "Gain block equal to HP you have lost this turn +6."
+    "NAME": "Responsibility"
   },
   "${modID}:C_Sack": {
     "DESCRIPTION": "Lose !${modID}:hurt! HP. NL Gain !B! block.",
@@ -188,8 +187,8 @@
     "NAME": "Ari's Feelings"
   },
   "${modID}:U_Bath": {
-    "DESCRIPTION": "For every 40 HP you lose from cards, raise your Max HP by !M!.",
-    "UPGRADE_DESCRIPTION": "Innate. NL For every 40 HP you lose from cards, raise your Max HP by !M!.",
+    "DESCRIPTION": "For every 30 HP you lose from cards, raise your Max HP by !M!.",
+    "UPGRADE_DESCRIPTION": "Innate. NL For every 30 HP you lose from cards, raise your Max HP by !M!.",
     "NAME": "Bath"
   },
   "${modID}:U_BodySlam": {
@@ -225,9 +224,9 @@
     "UPGRADE_DESCRIPTION": "Lose !${modID}:hurt! HP. NL Gain [E] [E] [E] ."
   },
   "${modID}:U_FlowerField": {
-    "DESCRIPTION": "Double the ${modID}:magic_scorch on you and ALL enemies. NL Exhaust.",
+    "DESCRIPTION": "Double the ${modID}:magic_scorch on ALL enemies. NL Exhaust.",
     "NAME": "Flower Field",
-    "UPGRADE_DESCRIPTION": "Triple the ${modID}:magic_scorch on you and ALL enemies. NL Exhaust."
+    "UPGRADE_DESCRIPTION": "Triple the ${modID}:magic_scorch on ALL enemies. NL Exhaust."
   },
   "${modID}:U_GrowingUp": {
     "DESCRIPTION": "Whenever you are healed this turn, gain equal amount of block.",
@@ -340,8 +339,8 @@
     "NAME": "Snack"
   },
   "${modID}:U_Teacher": {
-    "DESCRIPTION": "Ethereal. NL At the start of your turn, lose 10 HP and exhaust up to !M! card.",
-    "UPGRADE_DESCRIPTION": "At the start of your turn, lose 10 HP and exhaust up to !M! card.",
+    "DESCRIPTION": "Innate. NL At the start of your turn, lose 5 HP and exhaust up to !M! card.",
+    "UPGRADE_DESCRIPTION": "At the start of your turn, lose 5 HP and exhaust up to !M! card.",
     "NAME": "Teacher's Wisdom"
   }
 }

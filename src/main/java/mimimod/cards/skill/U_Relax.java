@@ -25,8 +25,8 @@ public class U_Relax extends BaseCard {
 
     public U_Relax() {
         super(ID, info);
-        setCustomVar("hurt",10);
-        setMagic(1,1);
+        setCustomVar("hurt",5);
+        setMagic(3,1);
     }
 
     public boolean canUse(AbstractPlayer p, AbstractMonster m) {

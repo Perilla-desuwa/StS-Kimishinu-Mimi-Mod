@@ -7,7 +7,7 @@
   },
   "${modID}:CuredPower": {
     "DESCRIPTIONS": [
-      "每当你因卡牌失去40点生命，便提高 #b",
+      "每当你因卡牌失去30点生命，便提高 #b",
       " 点最大生命。"
     ],
     "NAME": "治愈"
@@ -21,14 +21,14 @@
   },
   "${modID}:EnlightenPower": {
     "DESCRIPTIONS": [
-      "在你的回合开始时，失去10点生命，并消耗至多 #b",
+      "在你的回合开始时，失去4点生命，并消耗至多 #b",
       " 张牌。"
     ],
     "NAME": "启迪"
   },
   "${modID}:GrowUpPower": {
     "DESCRIPTIONS": [
-      "当你恢复生命时，获得等量的 #y格挡。"
+      "当你恢复生命时，获得等量的 #y格挡 。"
     ],
     "NAME": "成长"
   },
@@ -42,7 +42,7 @@
   "${modID}:KimishinuPower": {
     "DESCRIPTIONS": [
       "你每损失1点生命（相对于满生命），造成的伤害提高 #b",
-      "%。（当前提高 #b",
+      "% 。（当前提高 #b",
       "% 伤害。）"
     ],
     "NAME": "与你相恋到生命尽头"
@@ -50,14 +50,14 @@
   "${modID}:MagicFumePower": {
     "DESCRIPTIONS": [
       "在你的回合开始时，对你和所有敌人施加 #b",
-      " 层 #y魔法 #y烧伤。"
+      " 层 #y魔法烧伤 。"
     ],
     "NAME": "烟雾魔法"
   },
   "${modID}:MagicScorchPower": {
     "DESCRIPTIONS": [
       "在你的回合开始时，失去 #b",
-      " 点生命。若你因卡牌失去生命，则移除。",
+      " 点生命。若你因卡牌失去生命，则移除相应层数。",
       "在其回合开始时，失去 #b",
       " 点生命。"
     ],
@@ -66,7 +66,7 @@
   "${modID}:MagicSynergyPower": {
     "DESCRIPTIONS": [
       "每当你造成未被格挡的攻击伤害时，施加 #b",
-      " 层 #y魔法 #y烧伤。"
+      " 层 #y魔法烧伤 。"
     ],
     "NAME": "协同攻击"
   },
@@ -87,7 +87,7 @@
   "${modID}:SacrificePower": {
     "DESCRIPTIONS": [
       "每当你因卡牌失去生命时，对所有敌人施加 #b",
-      " 层 #y易伤。"
+      " 层 #y易伤 。"
     ],
     "NAME": "牺牲"
   },
@@ -107,7 +107,7 @@
   "${modID}:WarmthPower": {
     "DESCRIPTIONS": [
       "每当你因卡牌失去生命时，恢复 #b",
-      " 点 #y生命。"
+      " 点 #y生命 。"
     ],
     "NAME": "温暖"
   }

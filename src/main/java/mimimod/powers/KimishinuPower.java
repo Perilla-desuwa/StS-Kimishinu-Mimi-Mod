@@ -8,6 +8,8 @@ import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
 import com.megacrit.cardcrawl.powers.RupturePower;
 import com.megacrit.cardcrawl.powers.StrengthPower;
 
+import java.util.logging.Logger;
+
 import static mimimod.MimiMod.makeID;
 
 public class KimishinuPower extends BasePower {
@@ -39,7 +41,10 @@ public class KimishinuPower extends BasePower {
     }
 
     public float atDamageGive(float damage, DamageInfo.DamageType type) {
-        return type == DamageInfo.DamageType.NORMAL ? (int) (damage * (1.0F + 0.01F * (owner.maxHealth-owner.currentHealth))) : damage;
+        System.out.printf("生命值：%d,%d\n",owner.maxHealth,owner.currentHealth);
+        System.out.printf("输入伤害：%f\n",damage);
+        System.out.printf("Type：%s\n",type);
+        return type == DamageInfo.DamageType.NORMAL ? (damage * (1.0F + 0.01F * (owner.maxHealth-owner.currentHealth))) : damage;
     }
 
 }

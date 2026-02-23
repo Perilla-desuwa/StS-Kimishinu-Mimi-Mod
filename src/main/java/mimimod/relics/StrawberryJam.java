@@ -21,7 +21,7 @@ public class StrawberryJam extends BaseRelic {
     private static final RelicTier RARITY = RelicTier.COMMON;
     private static final LandingSound SOUND = LandingSound.CLINK;
 
-    private static final int DAMAGE = 2;
+    private static final int DAMAGE = 4;
 
     public StrawberryJam() {
         super(ID, NAME, Mimi.Meta.CARD_COLOR, RARITY, SOUND);
@@ -37,8 +37,8 @@ public class StrawberryJam extends BaseRelic {
             this.flash();
             AbstractDungeon.actionManager.addToTop(new RelicAboveCreatureAction(AbstractDungeon.player, this));
             for (int i=0;i<EnergyPanel.totalCount;i++){
-                addToBot(new DamageAllEnemiesAction(AbstractDungeon.player, DAMAGE, DamageInfo.DamageType.NORMAL,
-                        AbstractGameAction.AttackEffect.FIRE));
+                this.addToBot(new DamageAllEnemiesAction((AbstractCreature)null, DamageInfo.createDamageMatrix(DAMAGE, true),
+                        DamageInfo.DamageType.THORNS, AbstractGameAction.AttackEffect.FIRE));
             }
             EnergyPanel.setEnergy(0);
         }

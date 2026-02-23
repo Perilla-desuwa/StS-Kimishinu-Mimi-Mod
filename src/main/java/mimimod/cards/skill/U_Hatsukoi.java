@@ -26,7 +26,7 @@ public class U_Hatsukoi extends BaseCard {
         super(ID, info);
         setMagic(1, 0);
         setCostUpgrade(0);
-        setCustomVar("hurt", 10, 0);
+        setCustomVar("hurt", 5, 0);
         setExhaust(true);
     }
 

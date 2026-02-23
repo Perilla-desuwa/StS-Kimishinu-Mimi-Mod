@@ -21,7 +21,7 @@ public class CuredPower extends BasePower {
     public void wasHPLost(DamageInfo info, int damageAmount) {
         if (info.owner == this.owner) {
             hploss += damageAmount;
-            int threshold = 40;
+            int threshold = 30;
             while (hploss >= threshold) {
                 this.flash();
                 this.addToTop(new GainMaxHPAction(owner, owner, amount));

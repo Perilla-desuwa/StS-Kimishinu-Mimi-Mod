@@ -14,13 +14,12 @@ public class U_Snack extends BaseCard {
             CardType.SKILL,
             CardRarity.UNCOMMON,
             CardTarget.SELF,
-            1
+            0
     );
 
     public U_Snack() {
         super(ID, info);
-        setCostUpgrade(0);
-        setMagic(1, 0);
+        setMagic(1, 1);
         setExhaust(true);
     }
 

@@ -26,7 +26,8 @@ public class U_Jealousy extends BaseCard {
         super(ID, info);
 
         setDamage(12, 4);
-        setCustomVar("hurt", 12, 4);
+        setCustomVar("hurt", 12);
+        this.isMultiDamage = true;
     }
 
     @Override
@@ -35,7 +36,7 @@ public class U_Jealousy extends BaseCard {
                 AbstractGameAction.AttackEffect.NONE));
         addToBot(new SFXAction("ATTACK_HEAVY"));
         addToBot(new VFXAction(p, new CleaveEffect(), 0.1F));
-        addToBot(new DamageAllEnemiesAction(p, damage, DamageInfo.DamageType.NORMAL,
+        addToBot(new DamageAllEnemiesAction(p, multiDamage, DamageInfo.DamageType.NORMAL,
                 AbstractGameAction.AttackEffect.NONE));
     }
 }

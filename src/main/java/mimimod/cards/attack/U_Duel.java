@@ -20,10 +20,9 @@ public class U_Duel extends BaseCard {
 
     public U_Duel() {
         super(ID, info);
-        setDamage(8, 0);
+        setDamage(8, 3);
         setExhaust(true);
-        setMagic(3,0);
-        setCostUpgrade(0);
+        setMagic(3,1);
     }
 
     @Override

@@ -1,11 +1,12 @@
 package mimimod.potions;
 
 import com.badlogic.gdx.graphics.Color;
+import com.megacrit.cardcrawl.actions.common.HealAction;
 import com.megacrit.cardcrawl.core.AbstractCreature;
 import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
+import com.megacrit.cardcrawl.events.shrines.WeMeetAgain;
 import com.megacrit.cardcrawl.helpers.CardHelper;
 import com.megacrit.cardcrawl.rooms.AbstractRoom;
-import mimimod.actions.GainMaxHPAction;
 
 import static mimimod.MimiMod.makeID;
 
@@ -22,6 +23,14 @@ public class HealPotion extends BasePotion {
         this.isThrown = false;
     }
 
+    public boolean canUse() {
+        if (AbstractDungeon.actionManager.turnHasEnded && AbstractDungeon.getCurrRoom().phase == AbstractRoom.RoomPhase.COMBAT) {
+            return false;
+        } else {
+            return AbstractDungeon.getCurrRoom().event == null || !(AbstractDungeon.getCurrRoom().event instanceof WeMeetAgain);
+        }
+    }
+
     @Override
     public String getDescription() {
         return DESCRIPTIONS[0] + potency + DESCRIPTIONS[1];
@@ -30,7 +39,9 @@ public class HealPotion extends BasePotion {
     @Override
     public void use(AbstractCreature target) {
         if (AbstractDungeon.getCurrRoom().phase == AbstractRoom.RoomPhase.COMBAT) {
-            addToBot(new GainMaxHPAction(AbstractDungeon.player,AbstractDungeon.player,potency));
+            addToBot(new HealAction(AbstractDungeon.player,AbstractDungeon.player,potency));
+        }else{
+            AbstractDungeon.player.heal(potency);
         }
     }
 }

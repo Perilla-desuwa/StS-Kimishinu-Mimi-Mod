@@ -24,6 +24,7 @@ public class ScorchPotion extends BasePotion {
         super(ID, 5, PotionRarity.COMMON, PotionSize.BOTTLE, PotionColor.WEAK);
         this.labOutlineColor = new Color(9f/255f, 0f/255f, 115f/255f, 1f);;
         this.isThrown = true;
+        this.targetRequired = true;
     }
 
     @Override

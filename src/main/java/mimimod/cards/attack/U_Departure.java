@@ -23,7 +23,7 @@ public class U_Departure extends BaseCard {
         super(ID, info);
         setInnate(true);
         setDamage(10, 4);
-        setCustomVar("hurt", 5, 0);
+        setCustomVar("hurt", 3, 0);
         setExhaust(true);
     }
 

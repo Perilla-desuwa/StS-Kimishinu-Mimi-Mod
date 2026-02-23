@@ -16,12 +16,13 @@ public class U_Teacher extends BaseCard {
             CardType.POWER,
             CardRarity.UNCOMMON,
             CardTarget.SELF,
-            2
+            1
     );
 
     public U_Teacher() {
         super(ID, info);
-        setEthereal(true,false);
+        setInnate(true);
+        setCostUpgrade(0);
         setMagic(1);
     }
 

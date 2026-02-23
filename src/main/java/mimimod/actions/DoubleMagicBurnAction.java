@@ -19,11 +19,11 @@ public class DoubleMagicBurnAction extends AbstractGameAction {
     }
 
     public void update() {
-        if (AbstractDungeon.player.hasPower(MagicScorchPower.POWER_ID)) {
-            this.addToTop(new ApplyPowerAction(AbstractDungeon.player, this.source,
-                    new MagicScorchPower(AbstractDungeon.player, this.source, AbstractDungeon.player.getPower(MagicScorchPower.POWER_ID).amount * amount),
-                    AbstractDungeon.player.getPower(MagicScorchPower.POWER_ID).amount * amount));
-        }
+//        if (AbstractDungeon.player.hasPower(MagicScorchPower.POWER_ID)) {
+//            this.addToTop(new ApplyPowerAction(AbstractDungeon.player, this.source,
+//                    new MagicScorchPower(AbstractDungeon.player, this.source, AbstractDungeon.player.getPower(MagicScorchPower.POWER_ID).amount * amount),
+//                    AbstractDungeon.player.getPower(MagicScorchPower.POWER_ID).amount * amount));
+//        }
 
         if (!AbstractDungeon.getMonsters().areMonstersBasicallyDead()) {
             for (AbstractMonster monster : AbstractDungeon.getMonsters().monsters) {

@@ -14,13 +14,13 @@ public class U_ReanimationMagic extends BaseCard {
             CardType.SKILL,
             CardRarity.UNCOMMON,
             CardTarget.SELF,
-            4
+            3
     );
 
     public U_ReanimationMagic() {
         super(ID, info);
-        setCostUpgrade(3);
-        setMagic(35,0);
+        setCostUpgrade(2);
+        setMagic(32,0);
     }
 
     @Override

@@ -5,6 +5,7 @@ import com.megacrit.cardcrawl.actions.common.ApplyPowerAction;
 import com.megacrit.cardcrawl.actions.common.HealAction;
 import com.megacrit.cardcrawl.core.AbstractCreature;
 import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
+import com.megacrit.cardcrawl.events.shrines.WeMeetAgain;
 import com.megacrit.cardcrawl.helpers.CardHelper;
 import com.megacrit.cardcrawl.rooms.AbstractRoom;
 import mimimod.actions.GainMaxHPAction;
@@ -25,6 +26,14 @@ public class LifePotion extends BasePotion {
         this.isThrown = false;
     }
 
+    public boolean canUse() {
+        if (AbstractDungeon.actionManager.turnHasEnded && AbstractDungeon.getCurrRoom().phase == AbstractRoom.RoomPhase.COMBAT) {
+            return false;
+        } else {
+            return AbstractDungeon.getCurrRoom().event == null || !(AbstractDungeon.getCurrRoom().event instanceof WeMeetAgain);
+        }
+    }
+
     @Override
     public String getDescription() {
         return DESCRIPTIONS[0] + potency + DESCRIPTIONS[1];
@@ -32,8 +41,6 @@ public class LifePotion extends BasePotion {
 
     @Override
     public void use(AbstractCreature target) {
-        if (AbstractDungeon.getCurrRoom().phase == AbstractRoom.RoomPhase.COMBAT) {
-            addToBot(new HealAction(AbstractDungeon.player,AbstractDungeon.player,potency));
-        }
+        AbstractDungeon.player.increaseMaxHp(this.potency, true);
     }
 }

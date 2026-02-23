@@ -7,7 +7,7 @@
   },
   "${modID}:CuredPower": {
     "DESCRIPTIONS": [
-      "For every 40 HP you lose from cards, raise your Max HP by #b",
+      "For every 30 HP you lose from cards, raise your Max HP by #b",
       " ."
     ],
     "NAME": "Cured"
@@ -21,7 +21,7 @@
   },
   "${modID}:EnlightenPower": {
     "DESCRIPTIONS": [
-      "At the start of your turn, lose 10 HP and exhaust up to #b",
+      "At the start of your turn, lose 5 HP and exhaust up to #b",
       " cards."
     ],
     "NAME": "Enlighten"

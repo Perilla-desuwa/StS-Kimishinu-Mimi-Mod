@@ -22,7 +22,7 @@ public class EnlightenPower extends BasePower{
     public void atStartOfTurnPostDraw() {
         if (!AbstractDungeon.getMonsters().areMonstersBasicallyDead()) {
             this.flash();
-            this.addToBot(new DamageAction(this.owner, new DamageInfo(this.owner, 10, DamageInfo.DamageType.HP_LOSS),
+            this.addToBot(new DamageAction(this.owner, new DamageInfo(this.owner, 5, DamageInfo.DamageType.HP_LOSS),
                     AbstractGameAction.AttackEffect.BLUNT_LIGHT));
             addToBot(new ExhaustAction(amount, false,true,true));
         }

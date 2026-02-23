@@ -26,6 +26,7 @@ public class C_WandSlash extends BaseCard {
         super(ID, info);
         setDamage(8, 4);
         setCustomVar("hurt", 3, 0);
+        this.isMultiDamage = true;
     }
 
     @Override
@@ -34,7 +35,7 @@ public class C_WandSlash extends BaseCard {
                 AbstractGameAction.AttackEffect.BLUNT_LIGHT));
         this.addToBot(new SFXAction("ATTACK_HEAVY"));
         this.addToBot(new VFXAction(p, new CleaveEffect(), 0.1F));
-        addToBot(new DamageAllEnemiesAction(p, damage, DamageInfo.DamageType.NORMAL,
+        addToBot(new DamageAllEnemiesAction(p, multiDamage, DamageInfo.DamageType.NORMAL,
                 AbstractGameAction.AttackEffect.NONE));
     }
 }

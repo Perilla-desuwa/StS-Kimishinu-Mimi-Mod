@@ -15,38 +15,27 @@ public class C_Responsibility extends BaseCard {
             CardType.SKILL,
             CardRarity.COMMON,
             CardTarget.SELF,
-            2
+            1
     );
 
 
     public C_Responsibility() {
         super(ID, info);
+        setMagic(2,1);
     }
 
     @Override
     public void use(AbstractPlayer p, AbstractMonster m) {
         addToBot(new GainBlockAction(p,p,block));
-        if (!this.upgraded) {
-            this.rawDescription = cardStrings.DESCRIPTION;
-        } else {
-            this.rawDescription = cardStrings.UPGRADE_DESCRIPTION;
-        }
+        this.rawDescription = cardStrings.DESCRIPTION;
         this.initializeDescription();
     }
 
 
     public void applyPowers() {
         this.baseBlock = GameActionManager.damageReceivedThisTurn;
-        if (this.upgraded) {
-            this.baseBlock += 6;
-        }
-
         super.applyPowers();
-        if (!this.upgraded) {
-            this.rawDescription = cardStrings.DESCRIPTION;
-        } else {
-            this.rawDescription = cardStrings.UPGRADE_DESCRIPTION;
-        }
+        this.rawDescription = cardStrings.DESCRIPTION;
         this.rawDescription = this.rawDescription + cardStrings.EXTENDED_DESCRIPTION[0];
         this.initializeDescription();
     }

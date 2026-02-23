@@ -65,8 +65,7 @@
     "EXTENDED_DESCRIPTION": [
       " NL （获得 !B! 点 格挡 。）"
     ],
-    "NAME": "责任",
-    "UPGRADE_DESCRIPTION": "获得等同于你本回合已失去生命值+6的 格挡 。"
+    "NAME": "责任"
   },
   "${modID}:C_Sack": {
     "DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 获得 !B! 点 格挡 。",
@@ -188,8 +187,8 @@
     "NAME": "亚里的思绪"
   },
   "${modID}:U_Bath": {
-    "DESCRIPTION": "你每从卡牌中失去40点生命，获得 !M! 点最大生命值。",
-    "UPGRADE_DESCRIPTION": "  固有 。 NL 你每从卡牌中失去40点生命，获得 !M! 点最大生命值。",
+    "DESCRIPTION": "你每从卡牌中失去30点生命，获得 !M! 点最大生命值。",
+    "UPGRADE_DESCRIPTION": "  固有 。 NL 你每从卡牌中失去30点生命，获得 !M! 点最大生命值。",
     "NAME": "沐浴"
   },
   "${modID}:U_BodySlam": {
@@ -225,9 +224,9 @@
     "UPGRADE_DESCRIPTION": "失去 !${modID}:hurt! 点生命。 NL 获得 [E] [E] [E] 。"
   },
   "${modID}:U_FlowerField": {
-    "DESCRIPTION": "使你和所有敌人的 ${modID}:魔法烧伤 层数翻倍。 NL 消耗 。",
+    "DESCRIPTION": "使所有敌人的 ${modID}:魔法烧伤 层数翻倍。 NL 消耗 。",
     "NAME": "花田",
-    "UPGRADE_DESCRIPTION": "使你和所有敌人的 ${modID}:魔法烧伤 层数变为三倍。 NL 消耗 。"
+    "UPGRADE_DESCRIPTION": "使所有敌人的 ${modID}:魔法烧伤 层数变为三倍。 NL 消耗 。"
   },
   "${modID}:U_GrowingUp": {
     "DESCRIPTION": "本回合内，每当你恢复生命值，获得等量 格挡 。",
@@ -305,7 +304,7 @@
   },
   "${modID}:U_Present": {
     "DESCRIPTION": "每回合内你第三次从卡牌失去生命值时， NL 获得 [E] 。",
-    "UPGRADE_DESCRIPTION": "  固有 。 NL 每回合内你第三次从卡牌失去生命值时，NL 获得 [E] 。",
+    "UPGRADE_DESCRIPTION": "  固有 。 NL 每回合内你第三次从卡牌失去生命值时， NL 获得 [E] 。",
     "NAME": "礼物"
   },
   "${modID}:U_Promise": {
@@ -340,8 +339,7 @@
     "NAME": "零食"
   },
   "${modID}:U_Teacher": {
-    "DESCRIPTION": " 虚无 。 NL 在你的回合开始时，失去10点生命， 消耗 至多!M! 张牌。",
-    "UPGRADE_DESCRIPTION": "在你的回合开始时，失去10点生命， 消耗 至多!M! 张牌。",
+    "DESCRIPTION": " 固有 。 NL 在你的回合开始时，失去5点生命， 消耗 至多!M! 张牌。",
     "NAME": "教师的智慧"
   }
 }

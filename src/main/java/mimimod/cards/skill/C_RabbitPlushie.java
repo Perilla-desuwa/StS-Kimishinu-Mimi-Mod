@@ -17,14 +17,14 @@ public class C_RabbitPlushie extends BaseCard {
             CardType.SKILL,
             CardRarity.COMMON,
             CardTarget.SELF,
-            2
+            1
     );
 
 
     public C_RabbitPlushie() {
         super(ID, info);
-        setCustomVar("hurt",3,1);
-        setMagic(3,1);
+        setCustomVar("hurt",2,1);
+        setMagic(2,1);
         setExhaust(true);
     }
 

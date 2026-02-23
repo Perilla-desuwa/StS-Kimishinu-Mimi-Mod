@@ -10,7 +10,7 @@
     "NAME": "Strawberry Jam",
     "FLAVOR": "Sweet and foamy.",
     "DESCRIPTIONS": [
-      "At the end of your turn, consume ALL [E] , deal #b2 damage to ALL enemies for each [E] consumed."
+      "At the end of your turn, consume ALL [E] , deal #b4 damage to ALL enemies for each [E] consumed."
     ]
   },
   "${modID}:Salt": {
